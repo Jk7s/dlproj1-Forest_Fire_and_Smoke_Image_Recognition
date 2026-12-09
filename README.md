@@ -1,4 +1,4 @@
-# M.Tech Deep Learning Project – Fire vs Non-fire Image Classification
+# M.Tech Deep Learning Project – Forest Fire and Smoke Image Recognition
 
 - Student registration number: 2601050002
 - Dataset: Fire Dataset (Kaggle, `archive_1.zip`) – Dataset no: 18
