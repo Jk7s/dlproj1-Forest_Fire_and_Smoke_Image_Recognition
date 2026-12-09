@@ -1,9 +1,9 @@
 # M.Tech Deep Learning Project – Fire vs Non-fire Image Classification
 
-- Student registration number: **<YOUR_REG_NO>**
-- Dataset: Fire Dataset (Kaggle, `archive_1.zip`) – Project ID: **<YOUR_PROJECT_ID>**
+- Student registration number: 2601050002
+- Dataset: Fire Dataset (Kaggle, `archive_1.zip`) – Dataset no: 18
 - Class 1 (label 0): `fire`   Class 2 (label 1): `non_fire`
-- Kaggle URL: **<YOUR_KAGGLE_URL>**
+- Kaggle URL: https://www.kaggle.com/datasets/phylake1337/fire-dataset
 - Split per class: 8 training + 2 testing images (20 images total)
 
 ## Modules (fire_app/modelsdl)
